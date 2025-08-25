@@ -28,12 +28,12 @@ Stay updated with real-time weather data, elegant UI, and smooth animations.
 
 ## Clone the repository
 ```bash
-git clone https://github.com/yourusername/weather-app.git
+git clone https://github.com/usmanmobeen111/Weather-React.git
 ```
 
 ## Navigate into the project folder
 ```bash
-cd weather-app
+cd Weather-React
 ```
 
 ## Install dependencies
